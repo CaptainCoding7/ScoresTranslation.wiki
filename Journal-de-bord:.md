@@ -10,12 +10,12 @@ Discussion sur la compréhension du sujet et des objectifs
 Répartition des recherches à effectuer sur les éléments du livrable
 Répartition des docs/articles à lire ⇒ 2 personnes pour deux articles + 2 articles pour tout le monde
 
-à faire pour vendredi 12/02/2021
+### à faire pour vendredi 12/02/2021
 diagramme de Gantt
 lire les document + faire des recherches 
 réunir nos tests de score bleu pour produire une première implémentation fonctionnelle (pdf to txt ?)
 
-Vendredi 12/02/2021 11:57
+# Vendredi 12/02/2021 11:57
 Familiarisation du bleu score et tests en python avec des bibliothèques trouvées sur github : https://github.com/neural-dialogue-metrics/BLEU
 ⇒ Installation : 
 git clone https://github.com/neural-dialogue-metrics/BLEU.git
@@ -44,14 +44,14 @@ python ../metric_score.py -t ./trans1.txt -r ./ref1.txt ./ref2.txt ./ref3.txt -n
 
 
 
-Lundi 15/02/2021 18:52
+# Lundi 15/02/2021 18:52
 point avec le prof
 
 
 SYSTRAN/fuzzy-match: Library and command line utility to do approximate string matching of a source against a bitext index and get matched source and target. (github.com)
 
 
-Vendredi 26/02/2021
+# Vendredi 26/02/2021
 Récupération des bibliothèques/codes pour les scores
 Répartition des tests des scores
 Réalisation de l’interface graphique et premiers tests du score bleu avec l’interface  
@@ -59,13 +59,13 @@ Réalisation de l’interface graphique et premiers tests du score bleu avec l�
 
 
 
-Samedi/Dimanche 27-28/02
+# Samedi/Dimanche 27-28/02
 Tests de chaque score
 Amelioration de l’interface graphique (affichage du score bleu, affichage des textes sources/ref/hyp, barre de chargement)
 
 
 
-Lundi 01/03:
+# Lundi 01/03:
 création d’un github
 Mise en place d’Atom pour programmation commune
 RDV avec M. Ballier:
@@ -88,18 +88,18 @@ Pritie: importer/lire fichiers pdf sous python
 Huiting: ecriture dans un csv
 + chacun prepare un petit resumé de ses indicateurs (d’apres les articles) pour mettre dans le power point / preparer la presentation
 
-Vendredi 05/03/2021 + samedi + dimanche :
+# Vendredi 05/03/2021 + samedi + dimanche :
 Ajout des fonctions de lecture de pdf et d’export en csv
 Rassemblement des scores dans l’interface (ajout de wer et ter et meteor)
 
 
-Lundi 08/03/2021 :
+# Lundi 08/03/2021 :
 1er tests avec la librairie fuzzy-match
 Preparation de l’oral de mi-parcours 
 reunion avec M. Ballier
 
 
-Vendredi 12/03/2021 / samedi 13:
+# Vendredi 12/03/2021 / samedi 13:
 tests cder
 tests fuzzy-match, et debut d’adaptation
 utilisation de sacrebleu plutot que bleu (plus de pb de scores 0.0)
